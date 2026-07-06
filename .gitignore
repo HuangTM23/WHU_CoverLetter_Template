@@ -1,0 +1,29 @@
+# LaTeX 编译产物 / LaTeX build artifacts
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+*.fdb_latexmk
+*.xdv
+
+# 编译生成的 PDF（取消注释以忽略）
+# Compiled PDF (uncomment to ignore)
+# *.pdf
+
+# 编辑器临时文件 / Editor temporary files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
