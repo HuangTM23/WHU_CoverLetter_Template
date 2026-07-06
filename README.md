@@ -2,6 +2,10 @@
 
 [English](#english) | [中文](#中文)
 
+**预览 / Preview:**
+
+![Cover Letter Preview](preview-1.png)
+
 ---
 
 ## 中文
@@ -13,20 +17,22 @@
 ### 文件结构
 
 ```
-WHU-CoverLetter-Template/
-├── CoverLetter.tex    % 主模板文件
+WHU_CoverLetter_Template/
+├── CoverLetter.tex      % 主模板文件
+├── CoverLetter.pdf      % 编译后的 PDF 示例
+├── preview-1.png        % PDF 首页预览图
 ├── logo/
-│   └── whu.png        % 武汉大学校徽
-├── README.md          % 说明文档
-└── .gitignore         % Git 忽略规则
+│   └── whu.png          % 武汉大学校徽
+├── README.md            % 说明文档
+└── .gitignore           % Git 忽略规则
 ```
 
 ### 快速开始
 
 1. **克隆仓库**
    ```bash
-   git clone https://github.com/your-username/WHU-CoverLetter-Template.git
-   cd WHU-CoverLetter-Template
+   git clone https://github.com/HuangTM23/WHU_CoverLetter_Template.git
+   cd WHU_CoverLetter_Template
    ```
 
 2. **修改个人信息**
@@ -52,7 +58,7 @@ WHU-CoverLetter-Template/
 
 4. **填写正文内容**
 
-   在 `%---正文---` 标记处填写你的投稿信正文，模板中已预留背景、贡献、期刊匹配度等段落位置。
+   在正文区域填写你的投稿信内容，模板中已预留背景、贡献、期刊匹配度等段落位置。
 
 5. **编译**
    ```bash
@@ -86,20 +92,22 @@ This is a LaTeX cover letter template designed for faculty and students at Wuhan
 ### File Structure
 
 ```
-WHU-CoverLetter-Template/
-├── CoverLetter.tex    % Main template file
+WHU_CoverLetter_Template/
+├── CoverLetter.tex      % Main template file
+├── CoverLetter.pdf      % Compiled PDF example
+├── preview-1.png        % PDF first page preview
 ├── logo/
-│   └── whu.png        % WHU logo
-├── README.md          % Documentation
-└── .gitignore         % Git ignore rules
+│   └── whu.png          % WHU logo
+├── README.md            % Documentation
+└── .gitignore           % Git ignore rules
 ```
 
 ### Quick Start
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/WHU-CoverLetter-Template.git
-   cd WHU-CoverLetter-Template
+   git clone https://github.com/HuangTM23/WHU_CoverLetter_Template.git
+   cd WHU_CoverLetter_Template
    ```
 
 2. **Update personal information**
